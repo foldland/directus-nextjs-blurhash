@@ -1,7 +1,7 @@
 ####################################################################################################
 ## Build Packages
 
-FROM ghcr.io/pnpm/pnpm:12@sha256:349c846c6c9dab76b2f6fbf4b2df14d5a8c9b2a0fce92fc7e5c2eec3f437e801 AS build
+FROM ghcr.io/pnpm/pnpm:12@sha256:8a5af8c53326884c96ba3a339db7df8e8f80da63e2fb5518100924b73129a9ff AS build
 COPY . /extensions
 WORKDIR /extensions/packages/directus-extensions
 
