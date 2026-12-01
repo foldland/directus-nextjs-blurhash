@@ -30,18 +30,18 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@directus/sdk": "27.2.0",
     "@directus/types": "19.0.0",
     "@foldland/biome-configs": "1.6.3",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
     "directus-sdk-typegen": "0.2.1",
     "dotenv": "18.0.10",
     "pino": "9.7.0",
     "sharp": "0.35.5",
     "typescript": "7.0.2",
-    "vitest": "5.1.1",
+    "vitest": "5.1.2",
     "vitest-mock-extended": "6.0.1"
   },
   "peerDependencies": {
@@ -52,12 +52,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.21.0",
+      "version": "12.24.0",
       "onFail": "download"
     }
   },
