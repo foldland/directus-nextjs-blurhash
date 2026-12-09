@@ -30,7 +30,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@directus/sdk": "27.2.0",
     "@directus/types": "19.0.0",
     "@foldland/biome-configs": "1.6.3",
@@ -57,7 +57,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.24.0",
+      "version": "12.27.0",
       "onFail": "download"
     }
   },
