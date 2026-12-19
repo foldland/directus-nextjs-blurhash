@@ -3,6 +3,31 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [1.1.9](https://gitlab.fold.land/tools/directus-nextjs-blurhash/compare/v1.1.8..v1.1.9) - 2026-12-19
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([b5c60f0](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/b5c60f0487bcf7037b21e7d9dbfa26a281d43cd4)) - @renovate
+- **(deps)** lock file maintenance - ([1f849f6](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/1f849f6f4a85fb5a60a4c793d4dd703f0651066a)) - @renovate
+- **(deps)** update all non-major dependencies - ([43d34d6](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/43d34d6d638c28b3cee3feb39bd8a7057061dbc0)) - @renovate
+- **(deps)** update dependency vitest-mock-extended to v6 - ([0f8d9ba](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/0f8d9ba2da2583c9607aaf57cba3db2379872d55)) - @renovate
+- **(deps)** lock file maintenance - ([2aea3c0](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/2aea3c057cb7eab406051cb6270781cb78c378bd)) - @renovate
+- **(deps)** update all non-major dependencies - ([f91e252](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/f91e252ea72d0b5591843ee7dc8ec866d32a5171)) - @renovate
+- **(deps)** lock file maintenance - ([2949ff0](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/2949ff05830dd7cfda13c80934e5d03f9ea0cb11)) - @renovate
+- **(deps)** update docker.io/postgis/postgis docker tag to v19 - ([91f8a29](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/91f8a2910217cda0e86052134b5829b8d72dcd7b)) - @renovate
+- **(deps)** update dependency @directus/types to v19 - ([53e4afe](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/53e4afee6994acd3dddaff6faebd1a4bae8b79f4)) - @renovate
+- **(deps)** update all non-major dependencies - ([f659c9e](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/f659c9e6998503f43a9fbc5cbcc8c0e52733ff51)) - @renovate
+- **(deps)** lock file maintenance - ([4f8def3](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/4f8def37e1a288b140b0cd472200dd77168af8c5)) - @renovate
+- **(deps)** update all non-major dependencies - ([8e8720e](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/8e8720e8528719092c9d3f59a6ce1a130de5ac9b)) - @Renovate Bot
+- **(deps)** update all non-major dependencies - ([8ebca87](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/8ebca87e0c313649245dbf5c474caf690073f76c)) - @Renovate Bot
+
+#### Statistics
+- 13 commit(s) contributed to the release.
+- 40 day(s) passed between the first and last commit.
+- 13 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 44 day(s) passed between releases.
+---
 ## [1.1.8](https://gitlab.fold.land/tools/directus-nextjs-blurhash/compare/v1.1.7..v1.1.8) - 2026-11-05
 
 ### 🔨 Refactoring
@@ -33,9 +58,6 @@ All notable changes to this project will be documented in this file. See [conven
 - security fixes - ([56a5bc2](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/56a5bc26b0562cd8fddff7fe3be99a7863a19a1e)) - @nikolas.rimikis
 - remove security overrides - ([84e2f50](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/84e2f50e67df054348b736f2c4ce8145130d4bff)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 19 commit(s) contributed to the release.
 - 26 day(s) passed between the first and last commit.
@@ -65,9 +87,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency pnpm to v12 - ([a7d1003](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/a7d10039bdd50867268c190ee62a77dc486e6331)) - @renovate
 - add dockerignore - ([7e85ea8](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/7e85ea8598502d965e549c377afbe0f9fa7d4b68)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 8 commit(s) contributed to the release.
 - 7 day(s) passed between the first and last commit.
@@ -82,9 +101,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update all non-major dependencies - ([7c8502f](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/7c8502fae29b344dff89d896ac474fe9b5e171f3)) - @renovate
 - **(deps)** update dependency @directus/sdk to v25 - ([4aa0738](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/4aa073851fabefcc9f485933041dc1f98d5c98a8)) - @renovate
 - **(deps)** lock file maintenance - ([bea83d3](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/bea83d356cb21f56bc5325a3311fdf870ab1dcae)) - @renovate
-
-
-
 
 #### Statistics
 - 3 commit(s) contributed to the release.
@@ -103,9 +119,6 @@ All notable changes to this project will be documented in this file. See [conven
 
 - **(deps)** lock file maintenance - ([971c3df](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/971c3df33751613015a6e3c48470f8f770c8eb24)) - @renovate
 - **(deps)** update all non-major dependencies - ([4c51e43](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/4c51e43d5571d4fda13ebbd52287368f3f12aad9)) - @Renovate Bot
-
-
-
 
 #### Statistics
 - 3 commit(s) contributed to the release.
@@ -133,9 +146,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** lock file maintenance - ([7488886](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/7488886c370ff29c3774a1bedfe5d3a836b53eac)) - @renovate
 - **(deps)** update all non-major dependencies - ([feef738](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/feef7383143175c299daa494b5aec06bbe6d5667)) - @Renovate Bot
 - refine logging - ([aa6fe33](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/aa6fe33a052462829b9fd6389d407345b71770ab)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 9 commit(s) contributed to the release.
@@ -188,9 +198,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency typescript to v7 - ([082f3ea](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/082f3ea5c200f47a2e5398a379564e5d659a4316)) - @renovate
 - **(deps)** lock file maintenance - ([6469736](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/646973644ff95b5379d935aecad3b8f2e2389bea)) - @renovate
 
-
-
-
 #### Statistics
 - 36 commit(s) contributed to the release.
 - 65 day(s) passed between the first and last commit.
@@ -211,9 +218,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update docker.io/postgis/postgis:18-master docker digest to bf08586 - ([5a08c85](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/5a08c859ca0ec0df40284e2c3d772f3b4c9e773a)) - @renovate
 - **(deps)** update dependency @types/node to v24.12.4 - ([3fea26d](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/3fea26d51b01ad7c18da5272232fdf13426ce979)) - @renovate
 - **(deps)** update dependency pnpm to v11.1.2 - ([cefd818](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/cefd81843619f8272a4e7f747f7056e00adf1aa8)) - @renovate
-
-
-
 
 #### Statistics
 - 6 commit(s) contributed to the release.
@@ -261,9 +265,6 @@ All notable changes to this project will be documented in this file. See [conven
 
 - add dummy schema tools - ([2c99b3e](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/2c99b3e8b703b421abf695d42007c8848b405a00)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 28 commit(s) contributed to the release.
 - 14 day(s) passed between the first and last commit.
@@ -285,9 +286,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🚨 Tests
 
 - unit test format and blur size - ([0e05e70](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/0e05e708d1678ae92c0f9dd2dc638c4732a629f9)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 4 commit(s) contributed to the release.
@@ -318,8 +316,7 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @nikolas.rimikis made their first contribution 
+* @nikolas.rimikis made their first contribution
 
 #### Statistics
 - 9 commit(s) contributed to the release.
@@ -333,9 +330,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🔧 Chores
 
 - migrate ownership to fold:land - ([de28186](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/de281867dab9a5d1d3ddea033a1a39a355cc97e3)) - @Nikolas Rimikis
-
-
-
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -371,9 +365,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @renovate made their first contribution 
-* @Renovate Bot made their first contribution 
+* @renovate made their first contribution
+* @Renovate Bot made their first contribution
 
 #### Statistics
 - 21 commit(s) contributed to the release.
@@ -386,9 +379,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @Nikolas Rimikis made their first contribution  in !1
-* @Release Magician 🪄 made their first contribution 
+* @Nikolas Rimikis made their first contribution in !1
+* @Release Magician 🪄 made their first contribution
 
 #### Statistics
 - 0 commit(s) contributed to the release.
