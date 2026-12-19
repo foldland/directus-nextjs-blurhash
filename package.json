@@ -30,11 +30,11 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@directus/sdk": "27.2.0",
     "@directus/types": "19.0.0",
-    "@foldland/biome-configs": "1.6.3",
-    "@types/node": "26.6.11",
+    "@foldland/biome-configs": "1.7.1",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "directus-sdk-typegen": "0.2.1",
     "dotenv": "18.0.10",
@@ -52,12 +52,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0",
+      "version": "26.15.1",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.27.0",
+      "version": "12.29.0",
       "onFail": "download"
     }
   },
