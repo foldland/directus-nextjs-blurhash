@@ -3,6 +3,20 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [1.1.10](https://gitlab.fold.land/tools/directus-nextjs-blurhash/compare/v1.1.9..v1.1.10) - 2026-12-21
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([61d102e](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/61d102ed2e25729ae965c4260ec2d2f7827bc3e2)) - @renovate
+- **(deps)** lock file maintenance - ([b85ec30](https://gitlab.fold.land/tools/directus-nextjs-blurhash/commit/b85ec3002cafcbad8ceebf87c85994dc1035b2f5)) - @renovate
+
+#### Statistics
+- 2 commit(s) contributed to the release.
+- 0 day(s) passed between the first and last commit.
+- 2 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 2 day(s) passed between releases.
+---
 ## [1.1.9](https://gitlab.fold.land/tools/directus-nextjs-blurhash/compare/v1.1.8..v1.1.9) - 2026-12-19
 
 ### 🔧 Chores
