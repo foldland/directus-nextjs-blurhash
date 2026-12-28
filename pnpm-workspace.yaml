@@ -3,7 +3,6 @@ minimumReleaseAge: 4320 # 3 days - same as renovate
 minimumReleaseAgeExclude:
   - "@foldland/*"
     # security issues
-  - node@26.15.1
 
 registries:
   default: https://registry.npmjs.org/
@@ -46,4 +45,5 @@ updateConfig:
     - sharp
 
 overrides:
+  axios@>=1.7.6 <1.21.0: ^1.21.0
   vite@>=8.0.0 <8.1.7: ^8.1.7

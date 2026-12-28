@@ -1,0 +1,3 @@
+# domutils <4.0.2 memory & CPU exhaustion, strapi (transitively) uses domutils 2
+CVE-2026-145164 exp:2027-01-06
+CVE-2026-145165 exp:2027-01-06
